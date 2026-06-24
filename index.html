@@ -1,0 +1,939 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wanxinglong International Trade | HVAC & Refrigeration Supply</title>
+  <meta name="description" content="Premium B2B independent website concept for Wanxinglong International Trade (shanghai) Co., Ltd., supplier of HVAC, refrigeration, air conditioning accessories, tools and hardware.">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --paper: #f6f8fa;
+      --paper-2: #eef3f6;
+      --ink: #111820;
+      --muted: #607080;
+      --line: #dbe3e9;
+      --line-strong: #b9c8d2;
+      --blue: #1c6f94;
+      --blue-dark: #104b68;
+      --blue-soft: #e6f1f6;
+      --steel: #8da3b2;
+      --green: #2d7767;
+      --shadow: 0 24px 70px rgba(20, 45, 60, .12);
+      --shadow-soft: 0 12px 36px rgba(23, 45, 59, .08);
+      --radius: 8px;
+      --max: 1180px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      line-height: 1.5;
+      letter-spacing: 0;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button, input, textarea { font: inherit; }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, .92);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(219, 227, 233, .8);
+    }
+
+    .nav {
+      width: min(var(--max), calc(100% - 40px));
+      min-height: 76px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 250px;
+    }
+
+    .brand img {
+      width: 44px;
+      height: 44px;
+      object-fit: contain;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: #fff;
+      padding: 4px;
+    }
+
+    .brand-name {
+      font-size: 14px;
+      font-weight: 760;
+      line-height: 1.16;
+      letter-spacing: 0;
+    }
+
+    .brand-sub {
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.2;
+      margin-top: 3px;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      color: #3f4d58;
+      font-size: 13px;
+      font-weight: 650;
+      white-space: nowrap;
+    }
+
+    .nav-links a { transition: color .18s ease; }
+    .nav-links a:hover { color: var(--blue); }
+
+    .quote-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      padding: 0 18px;
+      border-radius: 4px;
+      background: var(--ink);
+      color: white;
+      font-size: 13px;
+      font-weight: 760;
+      box-shadow: 0 10px 24px rgba(17, 24, 32, .12);
+      white-space: nowrap;
+    }
+
+    main { overflow: hidden; }
+
+    .section {
+      width: min(var(--max), calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .hero {
+      position: relative;
+      padding: 76px 0 34px;
+      background:
+        linear-gradient(90deg, rgba(246,248,250,.96) 0 44%, rgba(255,255,255,.55) 44% 100%),
+        repeating-linear-gradient(90deg, transparent 0 79px, rgba(28,111,148,.05) 80px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, .92fr) minmax(420px, 1.08fr);
+      gap: 60px;
+      align-items: center;
+      min-height: 620px;
+    }
+
+    .hero-grid > *,
+    .capability > *,
+    .inquiry-grid > * {
+      min-width: 0;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 680px;
+      font-size: clamp(44px, 5.2vw, 76px);
+      line-height: .98;
+      font-weight: 780;
+      letter-spacing: 0;
+    }
+
+    h1 span {
+      display: block;
+    }
+
+    .hero-copy {
+      margin: 26px 0 0;
+      max-width: 560px;
+      color: #4e6070;
+      font-size: 18px;
+      line-height: 1.72;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 36px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 22px;
+      border: 1px solid var(--line-strong);
+      border-radius: 4px;
+      color: var(--ink);
+      background: #fff;
+      font-size: 14px;
+      font-weight: 760;
+      transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+    }
+
+    .btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-soft); }
+    .btn.primary { background: var(--blue); border-color: var(--blue); color: #fff; }
+    .btn.dark { background: var(--ink); border-color: var(--ink); color: #fff; }
+
+    .proof-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      margin-top: 46px;
+      max-width: 650px;
+      border: 1px solid var(--line);
+      background: var(--line);
+    }
+
+    .proof {
+      min-height: 92px;
+      padding: 18px;
+      background: rgba(255, 255, 255, .82);
+    }
+
+    .proof strong {
+      display: block;
+      font-size: 22px;
+      line-height: 1;
+      color: var(--blue-dark);
+    }
+
+    .proof span {
+      display: block;
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 680;
+      text-transform: uppercase;
+    }
+
+    .procurement-panel {
+      position: relative;
+      padding: 20px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, .9);
+      box-shadow: var(--shadow);
+    }
+
+    .panel-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 8px 8px 18px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .panel-title {
+      font-size: 14px;
+      font-weight: 780;
+    }
+
+    .panel-status {
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 780;
+    }
+
+    .hero-products {
+      display: grid;
+      grid-template-columns: 1.08fr .92fr;
+      gap: 16px;
+      padding-top: 18px;
+    }
+
+    .hero-card {
+      position: relative;
+      min-height: 235px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      overflow: hidden;
+    }
+
+    .hero-card.large { min-height: 500px; }
+    .hero-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      padding: 26px;
+      mix-blend-mode: multiply;
+    }
+
+    .mini-stack {
+      display: grid;
+      gap: 16px;
+    }
+
+    .media-caption {
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      bottom: 14px;
+      padding: 12px;
+      background: rgba(255,255,255,.92);
+      border: 1px solid rgba(219,227,233,.9);
+      color: #2b3944;
+      font-size: 12px;
+      font-weight: 720;
+    }
+
+    .category-preview {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      margin-top: -1px;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: var(--line);
+    }
+
+    .category-preview a {
+      display: flex;
+      min-height: 112px;
+      padding: 22px;
+      background: #fff;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      transition: background .18s ease;
+    }
+
+    .category-preview a:hover { background: var(--blue-soft); }
+    .category-preview strong { font-size: 16px; }
+    .category-preview span { color: var(--muted); font-size: 13px; margin-top: 4px; display: block; }
+
+    .arrow {
+      width: 34px;
+      height: 34px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--line-strong);
+      border-radius: 50%;
+      color: var(--blue-dark);
+      flex: 0 0 auto;
+    }
+
+    .block {
+      padding: 92px 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 34px;
+      margin-bottom: 38px;
+    }
+
+    h2 {
+      margin: 0;
+      max-width: 760px;
+      font-size: clamp(32px, 3.2vw, 52px);
+      line-height: 1.05;
+      font-weight: 760;
+      letter-spacing: 0;
+    }
+
+    .section-head p {
+      max-width: 410px;
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    .category-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr .9fr;
+      gap: 18px;
+    }
+
+    .category-tile {
+      min-height: 320px;
+      padding: 26px;
+      border: 1px solid var(--line);
+      background: var(--paper);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+    }
+
+    .category-tile img {
+      align-self: center;
+      height: 185px;
+      object-fit: contain;
+      margin: 6px 0 18px;
+      mix-blend-mode: multiply;
+    }
+
+    .category-tile h3, .product-card h3 {
+      margin: 0;
+      font-size: 20px;
+      line-height: 1.22;
+      font-weight: 760;
+    }
+
+    .category-tile p, .product-card p {
+      margin: 10px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .products-band {
+      background: var(--paper);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .product-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      min-height: 390px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-image {
+      height: 210px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      border-bottom: 1px solid var(--line);
+      background: linear-gradient(180deg, #fff 0%, #f8fafb 100%);
+    }
+
+    .product-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      mix-blend-mode: multiply;
+    }
+
+    .product-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .product-card h3 {
+      font-size: 16px;
+      line-height: 1.35;
+    }
+
+    .product-meta {
+      margin-top: auto;
+      padding-top: 18px;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 720;
+    }
+
+    .capability {
+      display: grid;
+      grid-template-columns: .95fr 1.05fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .factory-frame {
+      position: relative;
+      min-height: 520px;
+      border: 1px solid var(--line);
+      background: var(--paper);
+      overflow: hidden;
+    }
+
+    .factory-frame img {
+      width: 100%;
+      height: 520px;
+      object-fit: cover;
+      filter: saturate(.92) contrast(1.02);
+    }
+
+    .factory-note {
+      position: absolute;
+      left: 22px;
+      right: 22px;
+      bottom: 22px;
+      padding: 18px;
+      background: rgba(255,255,255,.92);
+      border: 1px solid rgba(219,227,233,.9);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .factory-note strong {
+      display: block;
+      font-size: 18px;
+    }
+
+    .cap-list {
+      display: grid;
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      margin-top: 34px;
+    }
+
+    .cap-item {
+      display: grid;
+      grid-template-columns: 42px 1fr;
+      gap: 16px;
+      padding: 20px;
+      background: #fff;
+    }
+
+    .cap-icon {
+      width: 42px;
+      height: 42px;
+      border: 1px solid var(--line-strong);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--blue);
+    }
+
+    .cap-item strong { display: block; font-size: 16px; }
+    .cap-item span { display: block; margin-top: 4px; color: var(--muted); font-size: 14px; }
+
+    .markets {
+      background: #101820;
+      color: #fff;
+      border-top: 1px solid #1f2d36;
+      border-bottom: 1px solid #1f2d36;
+    }
+
+    .markets h2 { color: #fff; }
+    .markets .section-head p { color: #b6c3cc; }
+
+    .market-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 1px;
+      background: rgba(255,255,255,.15);
+      border: 1px solid rgba(255,255,255,.14);
+    }
+
+    .market {
+      min-height: 158px;
+      padding: 18px;
+      background: #15212a;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .market strong {
+      font-size: 28px;
+      color: #8bd0ef;
+      line-height: 1;
+    }
+
+    .market span {
+      color: #d8e2e8;
+      font-size: 13px;
+      font-weight: 720;
+      line-height: 1.35;
+    }
+
+    .inquiry {
+      padding: 90px 0 56px;
+      background:
+        linear-gradient(180deg, #fff 0%, #f7f9fb 100%);
+    }
+
+    .inquiry-grid {
+      display: grid;
+      grid-template-columns: .95fr 1.05fr;
+      gap: 52px;
+      align-items: start;
+    }
+
+    .contact-points {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin-top: 34px;
+    }
+
+    .contact-point {
+      border: 1px solid var(--line);
+      background: #fff;
+      padding: 18px;
+      min-height: 112px;
+    }
+
+    .contact-point strong {
+      display: block;
+      font-size: 15px;
+    }
+
+    .contact-point span {
+      display: block;
+      margin-top: 7px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.45;
+    }
+
+    .form-panel {
+      border: 1px solid var(--line);
+      background: #fff;
+      padding: 24px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    label {
+      display: block;
+      color: #30404c;
+      font-size: 12px;
+      font-weight: 760;
+      margin-bottom: 8px;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      border: 1px solid var(--line-strong);
+      border-radius: 4px;
+      background: #fff;
+      color: var(--ink);
+      min-height: 46px;
+      padding: 12px;
+      font-size: 14px;
+      outline: none;
+      transition: border-color .18s ease, box-shadow .18s ease;
+    }
+
+    textarea { min-height: 128px; resize: vertical; }
+    input:focus, textarea:focus, select:focus {
+      border-color: var(--blue);
+      box-shadow: 0 0 0 4px rgba(28,111,148,.12);
+    }
+
+    .field { margin-bottom: 16px; }
+
+    .footer {
+      border-top: 1px solid var(--line);
+      background: #fff;
+      padding: 30px 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      width: min(var(--max), calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      animation: rise .7s ease forwards;
+    }
+
+    .delay-1 { animation-delay: .08s; }
+    .delay-2 { animation-delay: .16s; }
+    .delay-3 { animation-delay: .24s; }
+
+    @keyframes rise {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 980px) {
+      .nav { min-height: 68px; }
+      .nav-links { display: none; }
+      .brand { min-width: 0; }
+      .hero { padding-top: 46px; }
+      .hero-grid, .capability, .inquiry-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-grid { gap: 36px; min-height: 0; }
+      .category-preview, .category-grid, .product-grid, .market-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .section-head {
+        display: block;
+      }
+      .section-head p { margin-top: 16px; }
+      .market-grid .market:last-child { grid-column: span 2; }
+    }
+
+    @media (max-width: 640px) {
+      .section, .nav, .footer-inner {
+        width: calc(100vw - 28px);
+        max-width: calc(100vw - 28px);
+      }
+      body { overflow-x: hidden; }
+      .brand-name { font-size: 12px; }
+      .brand-sub { display: none; }
+      .quote-link { display: none; }
+      .hero {
+        background: linear-gradient(180deg, var(--paper) 0%, #fff 100%);
+        padding: 34px 0 24px;
+      }
+      h1 { font-size: 34px; line-height: 1.08; }
+      .hero-copy { font-size: 15px; max-width: 330px; }
+      .panel-head { display: block; }
+      .panel-status { margin-top: 10px; }
+      .proof-strip, .hero-products, .category-preview, .category-grid, .product-grid, .market-grid, .contact-points, .form-row {
+        grid-template-columns: 1fr;
+      }
+      .hero-card.large { min-height: 360px; }
+      .block { padding: 66px 0; }
+      .factory-frame, .factory-frame img { min-height: 360px; height: 360px; }
+      .market-grid .market:last-child { grid-column: auto; }
+      .footer-inner { display: block; }
+      .footer-inner div + div { margin-top: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Wanxinglong home">
+        <img src="alibaba-assets/logo.png" alt="Wanxinglong logo">
+        <span>
+          <span class="brand-name">Wanxinglong International Trade</span>
+          <span class="brand-sub">Shanghai · China</span>
+        </span>
+      </a>
+      <div class="nav-links">
+        <a href="#products">Products</a>
+        <a href="#capability">Capability</a>
+        <a href="#markets">Markets</a>
+        <a href="#inquiry">Contact</a>
+      </div>
+      <a class="quote-link" href="#inquiry">Request Quote</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="section hero-grid">
+        <div class="hero-content">
+          <h1 class="reveal"><span>HVAC &amp; Refrigeration</span><span>Supply for</span><span>Global Buyers</span></h1>
+          <p class="hero-copy reveal delay-1">Source HVAC accessories, refrigeration parts, installation tools, and hardware from a responsive Shanghai supplier for distributors and project buyers.</p>
+          <div class="hero-actions reveal delay-2">
+            <a class="btn primary" href="#inquiry">Request a Quote</a>
+            <a class="btn" href="#products">View Products</a>
+          </div>
+          <div class="proof-strip reveal delay-3" aria-label="Company proof points">
+            <div class="proof"><strong>100%</strong><span>Response rate</span></div>
+            <div class="proof"><strong>&le;3h</strong><span>Response time</span></div>
+            <div class="proof"><strong>101-200</strong><span>Team size</span></div>
+          </div>
+        </div>
+
+        <div class="procurement-panel reveal delay-2" aria-label="Product procurement preview">
+          <div class="panel-head">
+            <div>
+              <div class="panel-title">Selected supply categories</div>
+              <div class="brand-sub">HVAC · Refrigeration · Tools</div>
+            </div>
+            <div class="panel-status">Shanghai supplier</div>
+          </div>
+          <div class="hero-products">
+            <div class="hero-card large">
+              <img src="alibaba-assets/product-06-1601838403562.jpg" alt="Manual copper pipe cutter for HVAC installation">
+              <div class="media-caption">Pipe cutting tools · MOQ 1 unit</div>
+            </div>
+            <div class="mini-stack">
+              <div class="hero-card">
+                <img src="alibaba-assets/product-11-1601776111624.png" alt="Shielded copper cable for air conditioning">
+                <div class="media-caption">Installation tools</div>
+              </div>
+              <div class="hero-card">
+                <img src="alibaba-assets/product-08-1601838297903.png" alt="Phosphor copper welding rod">
+                <div class="media-caption">Refrigeration consumables</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="section category-preview">
+        <a href="#products"><span><strong>Air Conditioning Equipments</strong><span>Duct covers, elbows, cables, hangers</span></span><span class="arrow">→</span></a>
+        <a href="#products"><span><strong>Refrigeration Equipments</strong><span>Gauges, welding rods, protectors</span></span><span class="arrow">→</span></a>
+        <a href="#products"><span><strong>Tools &amp; Hardwares</strong><span>Pipe cutters, thermometers, fittings</span></span><span class="arrow">→</span></a>
+      </div>
+    </section>
+
+    <section class="block" id="products">
+      <div class="section">
+        <div class="section-head">
+          <h2>Organized product lines for HVAC procurement.</h2>
+          <p>Build a sharper independent site around category pages buyers already understand: air conditioning accessories, refrigeration parts, installation tools, and project hardware.</p>
+        </div>
+        <div class="category-grid">
+          <article class="category-tile">
+            <img src="alibaba-assets/product-01-1601841960287.png" alt="Air conditioner duct wall cover">
+            <div>
+              <h3>Air Conditioning Accessories</h3>
+              <p>Duct wall covers, elbows, hanger rods, shielded cable, and accessories for residential and commercial installation work.</p>
+            </div>
+          </article>
+          <article class="category-tile">
+            <img src="alibaba-assets/product-07-1601838424302.png" alt="Digital refrigerant gauge">
+            <div>
+              <h3>Refrigeration Parts</h3>
+              <p>Measurement tools, copper welding rods, thermal protectors, and consumables for refrigeration service and repair channels.</p>
+            </div>
+          </article>
+          <article class="category-tile">
+            <img src="alibaba-assets/product-15-1601806984849.jpg" alt="Manual pipe cutter">
+            <div>
+              <h3>Tools &amp; Hardwares</h3>
+              <p>Pipe cutters, thermometers, PVC fittings, manifolds, and common hardware for wholesalers and job-site buyers.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="products-band block">
+      <div class="section">
+        <div class="section-head">
+          <h2>Featured products from the current catalog.</h2>
+          <p>Use the first independent-site version to highlight a focused selection, then expand the catalog into deeper SEO product pages.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-image"><img src="alibaba-assets/product-16-1601805007098.png" alt="VIT-300S infrared thermometer"></div>
+            <div class="product-body"><h3>VIT-300S Infrared Thermometer</h3><p>Non-contact thermometer gun for service, inspection, and job-site maintenance.</p><div class="product-meta"><span>MOQ 1 unit</span><span>$21-25</span></div></div>
+          </article>
+          <article class="product-card">
+            <div class="product-image"><img src="alibaba-assets/product-08-1601838297903.png" alt="BCuP-2 copper welding rod"></div>
+            <div class="product-body"><h3>BCuP-2 Phosphor Copper Welding Rod</h3><p>Refrigeration welding consumable for copper wire and electrode applications.</p><div class="product-meta"><span>MOQ 50 boxes</span><span>$17.64</span></div></div>
+          </article>
+          <article class="product-card">
+            <div class="product-image"><img src="alibaba-assets/product-10-1601830532823.png" alt="Air conditioner cleaning cover kit"></div>
+            <div class="product-body"><h3>Air Conditioner Cleaning Cover Kit</h3><p>Waterproof funnel-shaped dust washing protector for maintenance teams.</p><div class="product-meta"><span>MOQ 10 pieces</span><span>$3.10-3.47</span></div></div>
+          </article>
+          <article class="product-card">
+            <div class="product-image"><img src="alibaba-assets/product-06-1601838403562.jpg" alt="Hydraulic steel pipe cutter"></div>
+            <div class="product-body"><h3>Hydraulic Steel Pipe Cutter</h3><p>5-50mm adjustable bearing blade cutter with OEM/ODM support.</p><div class="product-meta"><span>MOQ 1 piece</span><span>$7.59-7.99</span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="capability">
+      <div class="section capability">
+        <div class="factory-frame">
+          <img src="alibaba-assets/company-photo.jpg" alt="Wanxinglong company photo">
+          <div class="factory-note">
+            <strong>Shanghai-based supply partner</strong>
+            <p>Built for B2B sourcing, fast response, and multi-category HVAC procurement.</p>
+          </div>
+        </div>
+        <div>
+          <h2>Reliable sourcing support for repeat B2B buyers.</h2>
+          <p class="hero-copy">Wanxinglong International Trade (shanghai) Co., Ltd. presents itself as a trading company with a broad HVAC, refrigeration, and hardware catalog, positioned for distributors, wholesalers, contractors, and project procurement teams.</p>
+          <div class="cap-list">
+            <div class="cap-item"><div class="cap-icon">✓</div><div><strong>Fast commercial response</strong><span>Alibaba data shows 100% response rate and response time within 3 hours.</span></div></div>
+            <div class="cap-item"><div class="cap-icon">↗</div><div><strong>Broad catalog direction</strong><span>Air conditioning equipment, refrigeration equipment, tools, and hardware in one supplier story.</span></div></div>
+            <div class="cap-item"><div class="cap-icon">◎</div><div><strong>Export market fit</strong><span>Current market emphasis includes Eastern Asia, Mid East, South Asia, and Southeast Asia.</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="markets block" id="markets">
+      <div class="section">
+        <div class="section-head">
+          <h2>Market coverage aligned with regional distribution demand.</h2>
+          <p>The independent site should use regional landing pages and inquiry forms for the markets already visible in the Alibaba profile.</p>
+        </div>
+        <div class="market-grid">
+          <div class="market"><strong>33%</strong><span>Eastern Asia</span></div>
+          <div class="market"><strong>24%</strong><span>Mid East</span></div>
+          <div class="market"><strong>20%</strong><span>South Asia</span></div>
+          <div class="market"><strong>12%</strong><span>Southeast Asia</span></div>
+          <div class="market"><strong>5%</strong><span>South America</span></div>
+          <div class="market"><strong>4%</strong><span>Western Europe</span></div>
+          <div class="market"><strong>2%</strong><span>Eastern Europe</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inquiry" id="inquiry">
+      <div class="section inquiry-grid">
+        <div>
+          <h2>Send product requirements and get a fast quotation path.</h2>
+          <p class="hero-copy">The independent site should turn visitors into inquiries with a direct form, product category selector, and simple procurement language.</p>
+          <div class="contact-points">
+            <div class="contact-point"><strong>Company</strong><span>Wanxinglong International Trade (shanghai) Co., Ltd.</span></div>
+            <div class="contact-point"><strong>Location</strong><span>Shanghai, China</span></div>
+            <div class="contact-point"><strong>Business type</strong><span>Trading Company</span></div>
+            <div class="contact-point"><strong>Annual revenue</strong><span>US$50 Million - US$100 Million</span></div>
+          </div>
+        </div>
+        <form class="form-panel" onsubmit="event.preventDefault(); this.querySelector('.form-result').textContent='Thanks. Your inquiry draft is ready to connect with sales.';">
+          <div class="form-row">
+            <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" placeholder="Your name"></div>
+            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="name@company.com"></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="category">Product category</label><select id="category" name="category"><option>Air Conditioning Equipments</option><option>Refrigeration Equipments</option><option>Tools & Hardwares</option><option>Mixed sourcing list</option></select></div>
+            <div class="field"><label for="quantity">Estimated quantity</label><input id="quantity" name="quantity" placeholder="MOQ / order volume"></div>
+          </div>
+          <div class="field"><label for="message">Requirement</label><textarea id="message" name="message" placeholder="Tell us product model, size, destination market, certification, packaging, and timeline."></textarea></div>
+          <button class="btn dark" type="submit">Submit Inquiry</button>
+          <p class="form-result" aria-live="polite" style="margin:14px 0 0;color:var(--green);font-size:13px;font-weight:720;"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>© 2026 Wanxinglong International Trade (shanghai) Co., Ltd.</div>
+      <div>HVAC · Refrigeration · Tools &amp; Hardwares</div>
+    </div>
+  </footer>
+</body>
+</html>
